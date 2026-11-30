@@ -1,5 +1,5 @@
 Russia industrial production — Sheet 2
-updated_utc=2026-11-23T18:20:39.078874+00:00
+updated_utc=2026-11-30T19:24:48.454706+00:00
 rosstat_page=https://rosstat.gov.ru/enterprise_industrial
 
 current_seasonal=https://rosstat.gov.ru/storage/mediabank/sezon_2023_09-2026.xlsx

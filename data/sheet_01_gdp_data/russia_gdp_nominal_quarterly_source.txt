@@ -7,4 +7,4 @@ unit=bln_rub
 prices=current
 first_year=2019
 last_date=2026-06-30
-updated_at=2026-11-30T19:23:11.835524
+updated_at=2026-12-07T19:45:35.487467
